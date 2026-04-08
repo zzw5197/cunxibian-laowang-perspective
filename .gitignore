@@ -1,0 +1,13 @@
+# Temp files
+temp_*
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDF source files (too large to commit)
+*.pdf
+*.docx
+*.epub
+*.mobi
